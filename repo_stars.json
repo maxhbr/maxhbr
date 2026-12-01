@@ -1,6 +1,6 @@
 {
  "login": "maxhbr",
- "fetchedAt": "2026-11-30T15:57:52+00:00",
+ "fetchedAt": "2026-12-01T22:57:33+00:00",
  "repos": [
   {
    "name": "myconfig",
@@ -98,6 +98,12 @@
    "name": "innovation",
    "stars": 1,
    "url": "https://github.com/maxhbr/innovation",
+   "starredAt": []
+  },
+  {
+   "name": "embedded-with-agent-test",
+   "stars": 0,
+   "url": "https://github.com/maxhbr/embedded-with-agent-test",
    "starredAt": []
   },
   {
