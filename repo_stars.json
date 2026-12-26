@@ -1,6 +1,6 @@
 {
  "login": "maxhbr",
- "fetchedAt": "2026-12-25T11:43:00+00:00",
+ "fetchedAt": "2026-12-26T11:12:34+00:00",
  "repos": [
   {
    "name": "myconfig",
@@ -98,6 +98,12 @@
    "name": "innovation",
    "stars": 1,
    "url": "https://github.com/maxhbr/innovation",
+   "starredAt": []
+  },
+  {
+   "name": "wifi-ota-zephyr-display",
+   "stars": 0,
+   "url": "https://github.com/maxhbr/wifi-ota-zephyr-display",
    "starredAt": []
   },
   {
